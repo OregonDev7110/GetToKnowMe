@@ -22,7 +22,7 @@ const portfolioData = {
         {
             name: 'HTML/CSS',
             level: 'Beginner',
-            description: 'Responsive design, animations, preprocessors, accessibility'
+            description: 'Responsive design, animations, accessibility'
         },
 
         // {
